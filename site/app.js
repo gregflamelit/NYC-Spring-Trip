@@ -65,7 +65,9 @@ function renderStop(day, stop) {
   [...stop.links, ['Get directions', directions]].forEach(([label, url], index) => {
     const link = element('a', index === 0 ? 'button primary' : 'button', label);
     link.href = url;
-    link.setAttribute('aria-label', label + ' — ' + stop.title);
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.setAttribute('aria-label', label + ' — ' + stop.title + ' (opens in a new tab or window)');
     actions.append(link);
   });
   content.append(actions);
