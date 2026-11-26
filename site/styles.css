@@ -31,6 +31,11 @@ h1, h2, h3, p, figure { margin: 0; }
 .nav-days a, .footer a { font-size: .93rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .nav-days a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: transparent; }
 .nav-days a:hover, .nav-days a:focus-visible { text-decoration-color: currentColor; }
+.action-items { margin-top: 1.25rem; padding: 1rem clamp(1rem, 3vw, 1.6rem); background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: .35rem; }
+.action-items h2 { font-size: 1.5rem; line-height: 1.15; }
+.action-items ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem 2.5rem; margin: .65rem 0 0; padding-left: 1.4rem; }
+.action-items li { padding-left: .15rem; }
+.action-items li::marker { color: var(--accent); font-weight: 750; }
 .hero { display: grid; grid-template-columns: 1fr 1.08fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2rem, 5vw, 5rem); }
 .eyebrow { font-size: .875rem; color: var(--accent); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 h1, h2, h3 { font-family: var(--serif); }
@@ -78,6 +83,7 @@ h1 em { color: var(--accent); font-weight: 400; }
 .footer a { white-space: nowrap; }
 @media (max-width: 720px) {
   .shell { width: calc(100% - 2rem); }
+  .action-items ol { grid-template-columns: 1fr; }
   .hero { grid-template-columns: 1fr; gap: 1.5rem; }
   .hero-image img { aspect-ratio: 1.6; }
   .day-banner { grid-template-columns: 1.3fr 1fr; min-height: 9rem; }
