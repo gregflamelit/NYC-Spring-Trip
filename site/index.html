@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A New York City weekend itinerary for April 23–24, 2027.">
+  <meta name="theme-color" content="#f8f1e5">
+  <title>NYC Weekend with Friends</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./itinerary.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#itinerary">Skip to itinerary</a>
+  <header class="masthead" id="top">
+    <nav class="shell nav" aria-label="Weekend guide">
+      <a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span> NYC Weekend</a>
+      <div class="nav-days">
+        <a href="#friday">Friday</a>
+        <a href="#saturday">Saturday</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="trip-title">
+      <div class="hero-copy">
+        <p class="eyebrow trip-date" id="trip-date"></p>
+        <h1 id="trip-title">NYC Weekend<br>with <em>Friends.</em></h1>
+        <p class="intro">Broadway after dark, a morning on the water, and a Saturday that ends at the Comedy Cellar.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#itinerary">Explore the itinerary</a>
+          <a class="button outline" id="calendar" download="nyc-weekend-with-friends.ics" hidden>Add to calendar</a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="./images/waterfront.jpg" alt="Manhattan and the Brooklyn Bridge across the East River at sunset" width="768" height="512" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="shell itinerary" id="itinerary" aria-labelledby="itinerary-title" tabindex="-1">
+      <div class="section-heading">
+        <h2 id="itinerary-title">The itinerary</h2>
+        <p>All times Eastern. Check with venues for availability.</p>
+      </div>
+      <div class="next" id="next-stop" hidden>
+        <span class="eyebrow">Next up</span>
+        <a id="next-link"></a>
+      </div>
+      <noscript><p>Enable JavaScript to view the stops and download the itinerary.</p></noscript>
+      <div id="days"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-content">
+      <span class="wordmark"><span class="mark" aria-hidden="true">✳</span> NYC Weekend with Friends</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
